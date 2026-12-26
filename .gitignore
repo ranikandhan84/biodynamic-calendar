@@ -1,0 +1,17 @@
+/vendor/
+/vendor-bin/
+/.env
+/output/*
+!/output/.gitkeep
+!/output/tmp/
+/output/tmp/*
+!/output/tmp/.gitkeep
+# swisseph ephemeris files (large, separately licensed)
+*.se1
+swetest
+swetest.exe
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+/sweph/

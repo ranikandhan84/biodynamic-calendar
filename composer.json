@@ -1,0 +1,17 @@
+{
+    "name": "ranikandhan84/biodynamic-calendar",
+    "description": "Generates a Tamil Biodynamic agriculture calendar (PDF) from Swiss Ephemeris moon data.",
+    "type": "project",
+    "license": "Unlicense",
+    "keywords": ["biodynamic", "calendar", "moon", "swiss-ephemeris", "mpdf", "tamil"],
+    "require": {
+        "php": ">=8.0",
+        "mpdf/mpdf": "^8.2"
+    },
+    "scripts": {
+        "generate": "php bin/generate.php",
+        "serve": "php -S localhost:8000 -t public",
+        "check-lang": "php bin/check-lang.php"
+    },
+    "config": { "optimize-autoloader": true }
+}
